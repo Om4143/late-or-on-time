@@ -4,6 +4,8 @@ Predicting whether a train will arrive late at Frankfurt Hbf.
 
 **Try the app:** https://late-or-on-time.streamlit.app
 
+![Screenshot of the Late or On Time? app](figures/app_screenshot.png)
+
 This is my final project for the Data Science Bootcamp at WBS Coding School (November 2026).
 
 ## Why this project
