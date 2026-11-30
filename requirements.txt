@@ -1,0 +1,14 @@
+# App
+streamlit
+pandas
+pyarrow
+scikit-learn
+joblib
+holidays
+
+# Notebooks and charts
+numpy
+matplotlib
+duckdb
+huggingface_hub
+requests

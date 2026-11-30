@@ -1,0 +1,41 @@
+train_group,day_part,buffer_80pct_min,buffer_90pct_min,n_trains
+HLB,Night (0–5),6.0,12.0,849
+HLB,Morning rush (6–9),9.0,14.0,2052
+HLB,Midday (10–15),10.0,17.0,2967
+HLB,Evening rush (16–19),11.0,17.0,1981
+HLB,Late evening (20–23),8.0,15.0,1740
+ICE,Night (0–5),33.0,54.0,1688
+ICE,Morning rush (6–9),12.0,21.0,5499
+ICE,Midday (10–15),19.0,33.0,11541
+ICE,Evening rush (16–19),26.0,42.0,8370
+ICE,Late evening (20–23),28.0,49.0,6014
+Other_LD,Night (0–5),59.0,94.0,455
+Other_LD,Morning rush (6–9),13.0,24.0,165
+Other_LD,Midday (10–15),25.0,45.0,512
+Other_LD,Evening rush (16–19),23.0,34.0,522
+Other_LD,Late evening (20–23),34.0,55.0,370
+RB,Night (0–5),5.0,9.0,1413
+RB,Morning rush (6–9),6.0,10.0,4919
+RB,Midday (10–15),8.0,12.0,5762
+RB,Evening rush (16–19),10.0,14.0,3825
+RB,Late evening (20–23),8.0,14.0,3476
+RE,Night (0–5),9.0,18.0,1099
+RE,Morning rush (6–9),9.0,16.0,5246
+RE,Midday (10–15),11.0,18.0,6183
+RE,Evening rush (16–19),15.0,23.0,3977
+RE,Late evening (20–23),13.0,23.0,3373
+S,Night (0–5),3.0,6.0,987
+S,Morning rush (6–9),3.0,6.0,1710
+S,Midday (10–15),4.0,7.0,2100
+S,Evening rush (16–19),6.0,10.0,1703
+S,Late evening (20–23),5.0,8.0,1371
+VIA,Night (0–5),25.0,39.0,172
+VIA,Morning rush (6–9),11.0,18.0,2384
+VIA,Midday (10–15),12.0,19.0,4001
+VIA,Evening rush (16–19),15.0,22.0,2664
+VIA,Late evening (20–23),17.0,27.0,1274
+vlx,Night (0–5),11.0,16.0,102
+vlx,Morning rush (6–9),18.0,28.0,1267
+vlx,Midday (10–15),17.0,25.0,499
+vlx,Evening rush (16–19),20.0,27.0,788
+vlx,Late evening (20–23),17.0,24.0,322

@@ -1,0 +1,11 @@
+model,roc_auc,accuracy,recall,precision
+Baseline,0.5,0.609,0.0,0.0
+A_LogReg,0.7,0.658,0.516,0.568
+A_GradBoost,0.709,0.65,0.619,0.546
+B_LogReg,0.938,0.881,0.814,0.873
+B_GradBoost,0.946,0.884,0.824,0.873
+A_GradBoost_tuned,0.705,0.645,0.63,0.54
+B_GradBoost_tuned,0.945,0.884,0.818,0.877
+A_RandomForest,0.709,0.649,0.643,0.543
+B_RandomForest,0.941,0.88,0.813,0.871
+A_GradBoost_noweather,0.719,0.648,0.676,0.539
