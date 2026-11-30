@@ -114,4 +114,4 @@ This is an independent project and is not affiliated with Deutsche Bahn.
 ## Contact
 
 Omveer Singh
-[LinkedIn](https://www.linkedin.com/in/om4143)
+[LinkedIn](https://www.linkedin.com/in/osingh4143)

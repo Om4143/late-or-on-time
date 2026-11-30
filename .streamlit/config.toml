@@ -1,0 +1,7 @@
+# Theme for the "Late or On Time?" app (same colours as the presentation)
+[theme]
+base = "light"
+primaryColor = "#E08A1E"              # amber: buttons, sliders, ticked boxes, selected options
+backgroundColor = "#F6F4EE"           # warm off-white page background
+secondaryBackgroundColor = "#E6EDF4"  # light blue-grey: input fields, sidebar, expanders
+textColor = "#14213D"                 # dark navy text
