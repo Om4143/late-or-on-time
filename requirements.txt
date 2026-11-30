@@ -2,7 +2,7 @@
 streamlit
 pandas
 pyarrow
-scikit-learn
+scikit-learn==1.6.1   # must match the version the models were saved with
 joblib
 holidays
 

@@ -1,0 +1,24 @@
+# Mac
+.DS_Store
+
+# Python
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+venv/
+.env
+
+# Raw data (too big for GitHub, download it with notebook 01)
+data/monthly_processed_data/
+data/fra_rides.parquet
+data/model_df.parquet
+data/features.parquet
+data/.cache/
+.cache.sqlite
+
+# DuckDB temp files
+.tmp/
+
+# Claude / Streamlit skills
+.agents/
+.claude/
